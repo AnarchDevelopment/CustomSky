@@ -1,0 +1,36 @@
+{
+	"sun_moon": {
+		"states":[
+			"DisableDepthWrite",
+			"DisableAlphaWrite",
+			"DisableCulling"
+		],
+
+		"vertexShader" : "shaders/sun_moon.vertex",
+		"fragmentShader" : "shaders/sun_moon.fragment",
+		"samplerStates": [
+			{ "samplerIndex": 0, "textureWrap": "Clamp", "textureFilter": "Bilinear" }
+		]
+	},
+
+	"stars": {
+		"states":[
+			"DisableDepthWrite",
+			"DisableAlphaWrite",
+			"Blending"
+		],
+
+		"blendSrc": "OneMinusDestColor",
+		"blendDst": "One",
+
+		"vertexShader" : "shaders/color.vertex",
+		"fragmentShader" : "shaders/stars.fragment"
+	},
+
+	"skyplane": {
+		"states":[ "DisableDepthWrite", "DisableAlphaWrite" ],
+
+		"vertexShader" : "shaders/sky.vertex",
+		"fragmentShader" : "shaders/color.fragment"
+	}
+}
